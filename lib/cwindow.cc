@@ -621,6 +621,18 @@ CWindow::GetClientHeight(void)
  return Height;
 }
 
+void
+CWindow::SetClientWidth (uint width)
+{
+  CControl::SetWidth (width);
+}
+
+void
+CWindow::SetClientHeight (uint height)
+{
+  CControl::SetHeight (height);
+}
+
 //operators
 
 void *
